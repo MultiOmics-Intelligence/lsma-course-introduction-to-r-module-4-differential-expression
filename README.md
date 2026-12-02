@@ -70,7 +70,7 @@ most reads in the control samples, and PRG010, which treatment induces, in treat
 Run DESeq2 with `design = ~ condition` and control as the reference. List genes with padj < 0.05.
 Some padj values may be NA, so exclude those explicitly.
 
-Lesson to revisit: Module 4, lessons 1 and 2.
+Lesson to revisit: Module 4, lessons 1 and 4.
 
 **Checkpoint:** DESeq2 finds exactly the four built-in genes: PRG003 and PRG004 up, PRG007 down and
 PRG010 up.
@@ -80,7 +80,7 @@ PRG010 up.
 The true changes were PRG003 ×4, PRG004 ×3, PRG010 ×2 and PRG007 ×¼. Compare them with DESeq2's fold
 changes, and with simple CPM fold changes (each count ÷ the sample's library size × 1,000,000).
 
-Lesson to revisit: Module 4, lesson 2.
+Lesson to revisit: Module 4, lesson 4.
 
 **Checkpoint:** DESeq2's estimates are closer to the truth than CPM's but still smaller for the
 induced genes (for example about ×2.8 rather than ×4 for PRG003), because with only 12 genes the
@@ -96,7 +96,7 @@ Write `results/methods.md` with a `## Methods` heading and a `## Limitations` he
 name the aligner and counting tool, R and DESeq2 with their versions, the design formula, the
 reference level and the cut-off.
 
-Lesson to revisit: Module 4, lesson 3, and Module 3.
+Lesson to revisit: Module 4, lesson 5, and Module 3.
 
 **Checkpoint:** four labelled genes on the correct sides; someone could rerun your analysis from your
 methods alone; your limitations mention two replicates per group and simulated data.
